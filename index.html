@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funmark | Agência Criativa & Estratégica</title>
+    <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap](https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap)" rel="stylesheet">
+    
+    <!-- Chamada para o seu arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navegação -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)">
+                    <circle cx="50" cy="50" r="50" fill="#EA0000"/>
+                    <path d="M50 22 L78 72 H22 Z" stroke="white" stroke-width="4" fill="none"/>
+                    <line x1="38" y1="72" x2="60" y2="38" stroke="white" stroke-width="4"/>
+                </svg>
+                <span class="logo-text">Funmark</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#metodo">Método</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#donos">A Agência</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <button class="mobile-btn" id="mobile-btn" aria-label="Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#metodo" class="mobile-link">Método</a>
+        <a href="#servicos" class="mobile-link">Serviços</a>
+        <a href="#donos" class="mobile-link">A Agência</a>
+        <a href="#contato" class="mobile-link text-red">Contato</a>
+    </div>
+
+    <!-- Hero Section Slim -->
+    <section class="hero">
+        <div class="hero-grid-bg"></div>
+        <!-- Luzes Vermelhas Adicionadas -->
+        <div class="hero-glow glow-1"></div>
+        <div class="hero-glow glow-2"></div>
+        <div class="hero-glow glow-3"></div>
+        
+        <div class="container" style="display: flex; flex-direction: column; height: 100%; justify-content: space-between;">
+            
+            <div class="hero-main-area">
+                <div class="hero-content">
+                    <h1 class="reveal">CRIAMOS MARCAS<br>QUE <span class="text-red">DOMINAM.</span></h1>
+                    <p class="reveal delay-1">Não somos fornecedores, somos parceiros estratégicos. Desafiamos o convencional para escalar suas vendas e ditar as regras do mercado, aliando estética e performance.</p>
+                    <div class="hero-buttons reveal delay-2">
+                        <a href="#contato" class="btn btn-red">Avaliar Meu Cenário</a>
+                    </div>
+                </div>
+
+                <!-- Animação Abstrata "Ecossistema" no lado direito -->
+                <div class="hero-abstract-art reveal delay-2">
+                    <div class="orbit orbit-1">
+                        <div class="floating-node node-1"></div>
+                    </div>
+                    <div class="orbit orbit-2">
+                        <div class="floating-node node-2"></div>
+                    </div>
+                    <div class="orbit orbit-3"></div>
+                    <div class="core-node">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" style="width: 100%; height: 100%;">
+                            <circle cx="50" cy="50" r="50" fill="#EA0000"/>
+                            <path d="M50 22 L78 72 H22 Z" stroke="white" stroke-width="4" fill="none"/>
+                            <line x1="38" y1="72" x2="60" y2="38" stroke="white" stroke-width="4"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Bar (Slim com Animação) -->
+            <div class="stats-bar reveal delay-3">
+                <div class="stats-item">
+                    <h3><span class="prefix">+</span><span class="counter" data-target="150">0</span></h3>
+                    <p>Clientes atendidos ao longo da carreira</p>
+                </div>
+                <div class="stats-item">
+                    <h3><span class="prefix">+</span><span class="counter" data-target="1.2" data-decimals="1">0</span><span class="suffix">M</span></h3>
+                    <p>Milhões de reais gerenciados</p>
+                </div>
+                <div class="stats-item">
+                    <h3><span class="counter" data-target="60">0</span><span class="suffix">%</span></h3>
+                    <p>Aumento de receita em até 60%</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- O Método -->
+    <section id="metodo" class="methodology">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div>
+                    <h2 class="section-title">O MÉTODO</h2>
+                    <p class="section-desc">Quatro etapas cruciais para transformar atenção em receita recorrente.</p>
+                </div>
+            </div>
+
+            <div class="method-grid reveal">
+                <!-- Step 1 -->
+                <div class="method-step">
+                    <div class="step-icon-container">
+                        <!-- Ícone de Busca/Alvo como na imagem 3 -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                    </div>
+                    <div class="step-number">01</div>
+                    <h3>ENCONTRO</h3>
+                    <p>Posicionamento, clareza de proposta, atração qualificada.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="method-step">
+                    <div class="step-icon-container">
+                        <!-- Ícone de Pessoas como na imagem 3 -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div class="step-number">02</div>
+                    <h3>ENGAJAMENTO</h3>
+                    <p>Construção de marca, relacionamento e percepção de valor.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="method-step">
+                    <div class="step-icon-container">
+                        <!-- Ícone de Tela/Gráfico como na imagem 3 -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><polyline points="6 10 10 6 14 10 18 6"/></svg>
+                    </div>
+                    <div class="step-number">03</div>
+                    <h3>MONETIZAÇÃO</h3>
+                    <p>Estrutura de vendas, conversão, tráfego pago e canais comerciais.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="method-step">
+                    <div class="step-icon-container">
+                        <!-- Ícone de Usuário/Check como na imagem 3 -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/></svg>
+                    </div>
+                    <div class="step-number">04</div>
+                    <h3>RETENÇÃO</h3>
+                    <p>Pós-venda, recompra, recorrência e fidelização.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nossos Serviços -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div>
+                    <h2 class="section-title">SERVIÇOS</h2>
+                    <p class="section-desc">O ecossistema completo desenhado para alavancar o seu negócio com precisão estética e analítica.</p>
+                </div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Servico 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrapper">
+                        <!-- Tela -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>GESTÃO ESTRATÉGICA DE CANAIS DIGITAIS</h3>
+                    <p>Estratégias coesas e alinhamento visual para otimizar sua presença online de forma cirúrgica.</p>
+                    <a href="#contato" class="service-link">SABER MAIS →</a>
+                </div>
+
+                <!-- Servico 2 -->
+                <div class="service-card reveal delay-1">
+                    <div class="service-icon-wrapper">
+                        <!-- Funil -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                    </div>
+                    <h3>FUNIL DE VENDAS E CONVERSÕES</h3>
+                    <p>Otimização de cada etapa do processo de vendas, garantindo que o seu lead percorre o caminho ideal até a conversão.</p>
+                    <a href="#contato" class="service-link">SABER MAIS →</a>
+                </div>
+
+                <!-- Servico 3 -->
+                <div class="service-card reveal delay-2">
+                    <div class="service-icon-wrapper">
+                        <!-- Grafico de Barras -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                    </div>
+                    <h3>GESTÃO DE TRÁFEGO PAGO</h3>
+                    <p>Distribuição de verba de forma inteligente com campanhas altamente segmentadas para escalar a atração.</p>
+                    <a href="#contato" class="service-link">SABER MAIS →</a>
+                </div>
+
+                <!-- Servico 4 -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrapper">
+                        <!-- Prancheta/Documento -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <h3>CRIAÇÃO DE CRM E INDICADORES</h3>
+                    <p>Desenvolvimento e implementação de sistemas e KPIs para monitorar o seu desempenho em tempo real.</p>
+                    <a href="#contato" class="service-link">SABER MAIS →</a>
+                </div>
+
+                <!-- Servico 5 -->
+                <div class="service-card reveal delay-1">
+                    <div class="service-icon-wrapper">
+                        <!-- Alvo/Tempo -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    </div>
+                    <h3>PLANEJAMENTO ESTRATÉGICO DE MARKETING</h3>
+                    <p>Planos customizados e baseados em dados para atingir os objetivos específicos do seu momento atual.</p>
+                    <a href="#contato" class="service-link">SABER MAIS →</a>
+                </div>
+
+                <!-- Servico 6 -->
+                <div class="service-card reveal delay-2">
+                    <div class="service-icon-wrapper">
+                        <!-- Usuários -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>EXPERIÊNCIA DO CLIENTE (CX)</h3>
+                    <p>Mapeamento e otimização dos pontos de contacto para blindar a retenção e aumentar o LTV da sua base.</p>
+                    <a href="#contato" class="service-link">SABER MAIS →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donos / Fundadores -->
+    <section id="donos" class="founders">
+        <div class="container">
+            <div class="section-header reveal">
+                <div>
+                    <h2 class="section-title">A AGÊNCIA</h2>
+                    <p class="section-desc">A força diretiva que assegura o equilíbrio perfeito entre o design excecional e a estratégia analítica.</p>
+                </div>
+            </div>
+
+            <div class="founders-grid">
+                <div class="founder-card reveal">
+                    <div class="founder-img-wrapper">
+                        <!-- Insira o caminho real da imagem aqui -->
+                        <img src="imagens/Gustavo.png" alt="Gustavo - Fundador" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="founder-info">
+                        <h3>Gustavo</h3>
+                        <span class="role">Fundador & Diretor Criativo</span>
+                        <p>Especialista em branding, ele transforma conceitos abstratos em visuais de alto impacto. É o cérebro por trás da nossa estética impecável e das diretrizes visuais dos nossos clientes.</p>
+                    </div>
+                </div>
+
+                <div class="founder-card reveal delay-1">
+                    <div class="founder-img-wrapper">
+                        <!-- Insira o caminho real da imagem aqui -->
+                        <img src="imagens/Murilo.png" alt="Murilo - Co-Fundador" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="founder-info">
+                        <h3>Murilo</h3>
+                        <span class="role">Co-Fundador & Head Estratégico</span>
+                        <p>Mestre em comportamento do consumidor e marketing de performance. A sua missão é garantir que cada design entregue também converta, escale e gere receita real na base.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contato" class="cta-section">
+        <div class="container">
+            <div class="cta-content reveal">
+                <h2>Pronto para assumir o<br>controlo do seu mercado?</h2>
+                <a href="mailto:contato@funmark.com" class="btn btn-red" style="margin-top: 1rem;">Iniciar Conversa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé Minimalista -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo" style="margin-bottom: 1.5rem;">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" style="width: 28px; height: 28px;">
+                            <circle cx="50" cy="50" r="50" fill="#EA0000"/>
+                            <path d="M50 22 L78 72 H22 Z" stroke="white" stroke-width="4" fill="none"/>
+                            <line x1="38" y1="72" x2="60" y2="38" stroke="white" stroke-width="4"/>
+                        </svg>
+                        <span class="logo-text">Funmark</span>
+                    </a>
+                    <p class="footer-desc">Agência focada em branding de alto contraste, design e resultados estruturais. Elevamos negócios a níveis premium.</p>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Navegação</h4>
+                    <div class="footer-links">
+                        <a href="#metodo">Método</a>
+                        <a href="#servicos">Serviços</a>
+                        <a href="#donos">A Agência</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Contacto</h4>
+                    <div class="footer-links">
+                        <a href="mailto:contato@funmark.com" style="color: var(--text-light); font-weight: 400;">contato@funmark.com</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Funmark Agency. Todos os direitos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacidade</a>
+                    <a href="#">Termos</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Essencial -->
+    <script>
+        // Ano Automático
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Menu Mobile
+        const mobileBtn = document.getElementById('mobile-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        let isMenuOpen = false;
+
+        function toggleMenu() {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.classList.add('active');
+                mobileBtn.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
+            } else {
+                mobileMenu.classList.remove('active');
+                mobileBtn.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>';
+            }
+        }
+
+        mobileBtn.addEventListener('click', toggleMenu);
+        mobileLinks.forEach(link => link.addEventListener('click', () => {
+            if (isMenuOpen) toggleMenu();
+        }));
+
+        // Intersection Observer para Animações Reveal de Scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+        
+        setTimeout(() => {
+            document.querySelectorAll('.reveal').forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    el.classList.add('active');
+                }
+            });
+        }, 100);
+
+        // Animação de Contagem dos Números (Stats)
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200; 
+
+        const startCounters = (entries, obs) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    const counterElements = entry.target.querySelectorAll('.counter');
+                    counterElements.forEach(counter => {
+                        const target = +counter.getAttribute('data-target');
+                        const isDecimal = counter.getAttribute('data-decimals') === "1";
+                        let count = 0;
+                        
+                        const updateCount = () => {
+                            const inc = target / speed;
+                            if(count < target) {
+                                count += inc;
+                                if(isDecimal) {
+                                    counter.innerText = count.toFixed(1);
+                                } else {
+                                    counter.innerText = Math.ceil(count);
+                                }
+                                setTimeout(updateCount, 15);
+                            } else {
+                                counter.innerText = isDecimal ? target.toFixed(1) : target;
+                            }
+                        };
+                        updateCount();
+                    });
+                    obs.unobserve(entry.target); 
+                }
+            });
+        };
+
+        const counterObserver = new IntersectionObserver(startCounters, { threshold: 0.5 });
+        const statsBar = document.querySelector('.stats-bar');
+        if(statsBar) {
+            counterObserver.observe(statsBar);
+        }
+    </script>
+</body>
+</html>
